@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below. / Se usar este codigo ou dados, cite o artigo abaixo."
+title: "Code and data: Resex do Ciriaco forest cover, 1985-2025"
+authors:
+  - family-names: Lisboa
+    given-names: Luiz Henrique Vieira
+    orcid: "https://orcid.org/0009-0004-1861-7989"
+    affiliation: "Instituto Federal do Maranhao (IFMA), Campus Acailandia"
+  - family-names: Pereira
+    given-names: Kleber Sales
+preferred-citation:
+  type: article
+  title: "Uma ilha de floresta no arco do desmatamento: quarenta anos de cobertura vegetal na Reserva Extrativista do Ciriaco e no municipio de Cidelandia (MA), 1985-2025"
+  authors:
+    - family-names: Lisboa
+      given-names: Luiz Henrique Vieira
+    - family-names: Pereira
+      given-names: Kleber Sales
+  journal: "Revista DCS"
+  volume: 23
+  issue: 100
+  year: 2026
+  doi: "10.54899/dcs.v23i100.250"
+license: MIT
+keywords:
+  - extractive reserve
+  - deforestation
+  - MapBiomas
+  - Sentinel-2
+  - NDVI
+  - Amazon
+  - Maranhao
