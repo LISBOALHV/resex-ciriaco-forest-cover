@@ -1,5 +1,0 @@
-zone,year,ndvi_mean,ndvi_median,pct_area_below_0.45,pct_area_closed_canopy_ge_0.65
-interior,2016,0.72,0.78,8.3,80.0
-interior,2026,0.71,0.78,11.7,76.5
-ring_3km,2016,0.55,0.59,32.5,43.2
-ring_3km,2026,0.51,0.50,41.6,30.1
