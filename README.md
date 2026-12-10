@@ -10,7 +10,7 @@ Code and data for the article:
 
 > LISBOA, L. H. V.; PEREIRA, K. S. Uma ilha de floresta no arco do desmatamento: quarenta anos de cobertura vegetal na Reserva Extrativista do Ciriaco e no município de Cidelândia (MA), 1985-2025. **Revista DCS**, v. 23, n. 100, 2026. DOI: [10.54899/dcs.v23i100.250](https://doi.org/10.54899/dcs.v23i100.250)
 
-![Forest cover chart](figures/forest_cover_reserve_vs_municipality.png)
+![Forest cover chart](figures/forest-cover-reserve-vs-municipality.png)
 
 ## Summary
 
@@ -28,16 +28,16 @@ Dry-season NDVI (Sentinel-2) stayed stable inside the reserve (median 0.78 in 20
 
 ```
 gee/
-  01_mapbiomas_forest_cover.js     Forest and pasture area per year (MapBiomas), reserve vs. municipality
-  02_sentinel2_ndvi_2016_2026.js   Dry-season NDVI, vigor classes and 2016-2026 change, interior vs. 3 km ring
+  01-mapbiomas-forest-cover.js     Forest and pasture area per year (MapBiomas), reserve vs. municipality
+  02-sentinel2-ndvi-2016-2026.js   Dry-season NDVI, vigor classes and 2016-2026 change, interior vs. 3 km ring
 python/
-  plot_forest_cover.py             Comparison chart from the CSV tables
+  plot-forest-cover.py             Comparison chart from the CSV tables
 data/
-  table1_forest_cover.csv          Published forest cover values (Table 1)
-  table2_ndvi_dry_season.csv       Published NDVI statistics (Table 2)
-  table3_ndvi_change.csv           Published NDVI change areas (Table 3)
+  table1-forest-cover.csv          Published forest cover values (Table 1)
+  table2-ndvi-dry-season.csv       Published NDVI statistics (Table 2)
+  table3-ndvi-change.csv           Published NDVI change areas (Table 3)
 figures/
-  forest_cover_reserve_vs_municipality.png
+  forest-cover-reserve-vs-municipality.png
 ```
 
 ## Methods in short
@@ -57,8 +57,8 @@ figures/
 2. Paste a script from `gee/` and click **Run**.
 3. For results matching the article, upload the official ICMBio boundary as an asset and set `RESEX_ASSET` at the top of each script. Without it, the scripts use the WDPA polygon.
 4. Check the MapBiomas asset path (`MAPBIOMAS_ASSET`). The article used Collection 11.
-5. Start the exports in the **Tasks** tab. Files go to the `GEE_Ciriaco` folder in Google Drive.
-6. To redraw the chart: `pip install pandas matplotlib` and `python python/plot_forest_cover.py`.
+5. Start the exports in the **Tasks** tab. Files go to the `GEE-Ciriaco` folder in Google Drive.
+6. To redraw the chart: `pip install pandas matplotlib` and `python python/plot-forest-cover.py`.
 
 **Note:** the article processed Sentinel-2 in the Copernicus Data Space Ecosystem. The Earth Engine script reproduces the same workflow, so results may differ slightly from the published tables. The values in `data/` are the published ones.
 
@@ -103,9 +103,9 @@ O NDVI da estação seca (Sentinel-2) ficou estável dentro da reserva (mediana 
 
 ### Estrutura
 
-- `gee/01_mapbiomas_forest_cover.js`: área de floresta e pastagem por ano (MapBiomas), reserva e município.
-- `gee/02_sentinel2_ndvi_2016_2026.js`: NDVI da seca, classes de vigor e mudança 2016-2026, interior e anel de 3 km.
-- `python/plot_forest_cover.py`: gráfico comparativo a partir das tabelas.
+- `gee/01-mapbiomas-forest-cover.js`: área de floresta e pastagem por ano (MapBiomas), reserva e município.
+- `gee/02-sentinel2-ndvi-2016-2026.js`: NDVI da seca, classes de vigor e mudança 2016-2026, interior e anel de 3 km.
+- `python/plot-forest-cover.py`: gráfico comparativo a partir das tabelas.
 - `data/`: valores publicados no artigo (Tabelas 1, 2 e 3).
 
 ### Como usar
@@ -114,8 +114,8 @@ O NDVI da estação seca (Sentinel-2) ficou estável dentro da reserva (mediana 
 2. Cole um script da pasta `gee/` e clique em **Run**.
 3. Para reproduzir o artigo, suba o limite oficial do ICMBio como asset e preencha `RESEX_ASSET` no início de cada script. Sem isso, os scripts usam o polígono do WDPA.
 4. Confira o caminho do asset do MapBiomas (`MAPBIOMAS_ASSET`). O artigo usou a Coleção 11.
-5. Rode as exportações na aba **Tasks**. Os arquivos vão para a pasta `GEE_Ciriaco` do Google Drive.
-6. Para refazer o gráfico: `pip install pandas matplotlib` e `python python/plot_forest_cover.py`.
+5. Rode as exportações na aba **Tasks**. Os arquivos vão para a pasta `GEE-Ciriaco` do Google Drive.
+6. Para refazer o gráfico: `pip install pandas matplotlib` e `python python/plot-forest-cover.py`.
 
 **Observação:** no artigo, o Sentinel-2 foi processado no Copernicus Data Space Ecosystem. O script do Earth Engine reproduz o mesmo fluxo, então os resultados podem variar um pouco em relação às tabelas publicadas. Os valores em `data/` são os publicados.
 
